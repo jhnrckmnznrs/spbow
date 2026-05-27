@@ -1,0 +1,25 @@
+# Rust build artifacts
+/target/
+
+# Generated output files
+grayfeatures*.csv
+*.features.csv
+
+# Local input/data files
+spacing.csv
+data/
+images/
+PhD/
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
