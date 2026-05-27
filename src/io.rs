@@ -17,7 +17,7 @@ pub fn collect_csv_files<P: AsRef<Path>>(root: P) -> Vec<PathBuf> {
                 && e.path()
                     .extension()
                     .and_then(|ext| ext.to_str())
-                    .map_or(false, |ext| ext.eq_ignore_ascii_case("csv"))
+                    .is_some_and(|ext| ext.eq_ignore_ascii_case("csv"))
         })
         .map(|e| e.into_path())
         .collect();
